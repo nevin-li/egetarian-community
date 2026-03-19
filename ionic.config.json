@@ -1,0 +1,7 @@
+{
+  "name": "vegetarian-community",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}
